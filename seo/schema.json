@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Jabones Artesanales Naturales",
+  "description": "Jabones faciales artesanales 100% naturales con avena, arroz y cebada. Skincare premium para cuidado facial saludable.",
+  "url": "https://yourdomain.com",
+  "telephone": "+51XXXXXXXX",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Huancayo",
+    "addressLocality": "Huancayo",
+    "addressRegion": "Junín",
+    "postalCode": "12000",
+    "addressCountry": "PE"
+  },
+  "sameAs": [
+    "https://www.facebook.com/jabones-artesanales",
+    "https://www.instagram.com/jabones-artesanales",
+    "https://wa.me/51XXXXXXXX"
+  ],
+  "priceRange": "$$",
+  "image": "https://yourdomain.com/assets/images/products/avena.png",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Jabón de Avena",
+      "description": "Jabón artesanal de avena hidratante y calmante",
+      "price": "12",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Jabón de Arroz",
+      "description": "Jabón artesanal de arroz aclarante y suavizante",
+      "price": "12",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Jabón de Cebada",
+      "description": "Jabón artesanal de cebada purificante y revitalizante",
+      "price": "12",
+      "priceCurrency": "PEN",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}

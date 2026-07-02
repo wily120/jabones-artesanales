@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MARI - Jabones artesanales naturales con arroz y vitamina E. Skincare premium 100% natural. Blanqueador, quitamanchas, limpieza profunda. Compra en línea con envío a Huancayo y provincias.">
+    <meta name="keywords" content="jabones faciales naturales, jabón de avena, jabón de arroz, jabón de cebada, skincare Perú, jabones artesanales Huancayo">
+    <meta name="author" content="Jabones Artesanales Naturales">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jabones Artesanales Naturales - Skincare Premium">
+    <meta property="og:description" content="Jabones faciales 100% naturales con avena, arroz y cebada. Cuidado facial saludable y profesional.">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/products/avena.png">
+    <meta property="og:site_name" content="Jabones Artesanales Naturales">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jabones Artesanales Naturales - Skincare Premium">
+    <meta name="twitter:description" content="Jabones faciales 100% naturales. Avena, arroz y cebada para una piel más saludable.">
+    <meta name="twitter:image" content="https://yourdomain.com/assets/images/products/avena.png">
+    
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Jabones Artesanales Naturales",
+      "description": "Jabones faciales artesanales 100% naturales con avena, arroz y cebada",
+      "url": "https://yourdomain.com",
+      "telephone": "+51934820460",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Huancayo",
+        "addressLocality": "Huancayo",
+        "addressRegion": "Junín",
+        "postalCode": "12000",
+        "addressCountry": "PE"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+    
+    <title>MARI - Jabones Artesanales Naturales | Skincare Premium Perú</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/51934820460?text=Hola%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20los%20jabones%20artesanales" 
+       class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Contactar por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <img src="assets/images/logo_mari.png" alt="MARI" style="height: 40px; width: auto; margin-right: 0.5rem;">
+                MARI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#beneficios">Beneficios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-primary btn-sm ms-2" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                            <i class="bi bi-bag-fill"></i> Carrito <span class="badge bg-danger" id="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="row w-100 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-3" style="color: #2D3E2D;">
+                        Jabones MARI - Cuidado Natural para tu Piel
+                    </h1>
+                    <p class="lead mb-4" style="color: #666;">
+                        Jabones artesanales con fórmulas potentes de arroz y vitamina E. Cuidado facial 100% natural, sin químicos agresivos. Resultados visibles desde la primera semana.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#productos" class="btn btn-lg" style="background-color: #A7C4A0; color: white;">
+                            <i class="bi bi-bag-plus"></i> Comprar Ahora
+                        </a>
+                        <a href="#beneficios" class="btn btn-lg btn-outline-secondary">
+                            <i class="bi bi-info-circle"></i> Conocer Más
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="hero-image-container">
+                        <img src="assets/images/products/jabon_panal.png" alt="Jabón MARI con textura de panal" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS SECTION -->
+    <section id="productos" class="py-5" style="background-color: #F5F5F0;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold mb-3" style="color: #2D3E2D;">Nuestros Productos</h2>
+                <p class="lead" style="color: #666;">Tres opciones naturales para el cuidado de tu piel</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Jabón MARI Arroz y Vitamina E -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/jabon_panal.png" alt="Jabón MARI Arroz y Vitamina E" class="product-image">
+                            <span class="badge-featured">Blanqueador</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Jabon de Arroz y Vitamina E</h3>
+                            <p class="product-description">Fórmula potente de arroz y vitamina E. Efecto blanqueador y tono uniforme. Exfoliación suave y profunda.</p>
+                            <div class="product-benefits">
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Blanquea y aclara</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Tono uniforme</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Exfoliación suave</small>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">S/ 12.00</span>
+                                <button class="btn btn-sm" style="background-color: #E7D3B0; color: #2D3E2D;" onclick="addToCart('MARI Arroz y Vitamina E', 12, 'assets/images/products/jabon_panal.png')">
+                                    <i class="bi bi-plus-circle"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MARI Quitamanchas Natural -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/jabon_panal.png" alt="MARI Quitamanchas Natural" class="product-image">
+                            <span class="badge-featured" style="background-color: #E7D3B0;">Quitamanchas</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Jabon Quitamanchas Natural</h3>
+                            <p class="product-description">Elimina manchas naturalmente. Acción potente contra manchas oscuras y lunares. Piel más clara y radiante.</p>
+                            <div class="product-benefits">
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Elimina manchas</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Piel radiante</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Acción natural</small>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">S/ 12.00</span>
+                                <button class="btn btn-sm" style="background-color: #E7D3B0; color: #2D3E2D;" onclick="addToCart('MARI Quitamanchas Natural', 12, 'assets/images/products/jabon_panal.png')">
+                                    <i class="bi bi-plus-circle"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MARI Quita Espinillas y Poros -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/jabon_panal.png" alt="MARI Quita Espinillas y Poros" class="product-image">
+                            <span class="badge-featured" style="background-color: #A7C4A0; color: white;">Purificante</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Jabon Quita Espinillas</h3>
+                            <p class="product-description">Limpieza profunda de poros. Elimina espinillas y puntos negros. Piel purificada y radiante.</p>
+                            <div class="product-benefits">
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Limpia poros</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Elimina espinillas</small><br>
+                                <small><i class="bi bi-check-circle" style="color: #A7C4A0;"></i> Piel purificada</small>
+                            </div>
+                            <div class="product-footer">
+                                <span class="product-price">S/ 12.00</span>
+                                <button class="btn btn-sm" style="background-color: #E7D3B0; color: #2D3E2D;" onclick="addToCart('MARI Quita Espinillas', 12, 'assets/images/products/jabon_panal.png')">
+                                    <i class="bi bi-plus-circle"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS SECTION -->
+    <section id="beneficios" class="py-5" style="background-color: #FFFFFF;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold mb-3" style="color: #2D3E2D;">¿Por Qué Elegir Nuestros Jabones?</h2>
+                <p class="lead" style="color: #666;">Beneficios comprobados para tu piel</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon">
+                            <i class="bi bi-flower1"></i>
+                        </div>
+                        <h4 class="mt-3 mb-2">100% Natural</h4>
+                        <p style="color: #666;">Sin químicos agresivos ni conservantes artificiales. Solo ingredientes puros y naturales.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon">
+                            <i class="bi bi-hand-thumbs-up"></i>
+                        </div>
+                        <h4 class="mt-3 mb-2">Mejora Textura</h4>
+                        <p style="color: #666;">Suaviza y refina la textura de la piel. Resultados visibles desde la primera semana.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon">
+                            <i class="bi bi-brightness-high"></i>
+                        </div>
+                        <h4 class="mt-3 mb-2">Aclara Rostro</h4>
+                        <p style="color: #666;">Reduce manchas y unifica el tono. Piel más luminosa y radiante.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4 class="mt-3 mb-2">Limpieza Profunda</h4>
+                        <p style="color: #666;">Elimina impurezas sin dañar la barrera natural. Piel limpia y protegida.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS SECTION -->
+    <section id="testimonios" class="py-5" style="background-color: #F5F5F0;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold mb-3" style="color: #2D3E2D;">Lo Que Dicen Nuestros Clientes</h2>
+                <p class="lead" style="color: #666;">Testimonios reales de personas que transformaron su piel</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                        </div>
+                        <p class="testimonial-text">"Mi piel cambió completamente en dos semanas. El jabón de avena es increíble, muy suave y mi piel está más hidratada que nunca."</p>
+                        <p class="testimonial-author"><strong>María García</strong><br><small style="color: #999;">Huancayo</small></p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                        </div>
+                        <p class="testimonial-text">"Tengo piel sensible y estos jabones son perfectos. No me causan irritación y mi acné ha mejorado mucho. ¡Muy recomendado!"</p>
+                        <p class="testimonial-author"><strong>Carlos López</strong><br><small style="color: #999;">Junín</small></p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                            <i class="bi bi-star-fill" style="color: #FFC107;"></i>
+                        </div>
+                        <p class="testimonial-text">"El jabón de arroz aclaró mis manchas de forma visible. Mi rostro se ve más luminoso y uniforme. ¡Estoy enamorada del resultado!"</p>
+                        <p class="testimonial-author"><strong>Ana Rodríguez</strong><br><small style="color: #999;">Concepción</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-5" style="background-color: #FFFFFF;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold mb-3" style="color: #2D3E2D;">Preguntas Frecuentes</h2>
+                <p class="lead" style="color: #666;">Resolvemos tus dudas sobre nuestros productos</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion" data-aos="fade-up">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    ¿Hacen envíos a otras provincias?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sí, realizamos envíos a todo Perú. Para clientes de Huancayo, la compra es sin restricciones. Para otras provincias, el pedido mínimo es de 3 unidades. Esto nos permite optimizar costos de envío.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    ¿Cuánto dura cada jabón?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Cada jabón dura aproximadamente 3-4 semanas con uso diario (una vez al día). La durabilidad depende de la frecuencia de uso y de cómo se guarde (en lugar seco).
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    ¿Es apto para piel sensible?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sí, todos nuestros jabones son 100% naturales y sin químicos agresivos. El jabón de avena es especialmente recomendado para pieles sensibles. Si tienes alergias específicas, consulta los ingredientes antes de comprar.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    ¿Cuál es el tiempo de entrega?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Para Huancayo: 1-2 días hábiles. Para otras provincias: 3-5 días hábiles según la ubicación. Los tiempos pueden variar según la disponibilidad de transporte.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section id="contacto" class="py-5" style="background-color: #F5F5F0;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold mb-3" style="color: #2D3E2D;">Ponte en Contacto</h2>
+                <p class="lead" style="color: #666;">¿Preguntas? Estamos aquí para ayudarte</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon">
+                            <i class="bi bi-whatsapp"></i>
+                        </div>
+                        <h4 class="mt-3">WhatsApp</h4>
+                        <p><a href="https://wa.me/51934820460" target="_blank" style="color: #A7C4A0; text-decoration: none;">+51 934 820 460</a></p>
+                        <small style="color: #999;">Respuesta inmediata</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h4 class="mt-3">Ubicación</h4>
+                        <p>Huancayo, Junín<br>Perú</p>
+                        <small style="color: #999;">Envíos a todo el país</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <h4 class="mt-3">Email</h4>
+                        <p><a href="mailto:info@jabones.com" style="color: #A7C4A0; text-decoration: none;">info@jabones.com</a></p>
+                        <small style="color: #999;">Respuesta en 24 horas</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <form id="contactForm" class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Tu email" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="text" class="form-control" placeholder="Asunto" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="4" placeholder="Tu mensaje" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-lg w-100" style="background-color: #A7C4A0; color: white;">
+                                    <i class="bi bi-send"></i> Enviar Mensaje
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <h5 class="mb-3">Jabones Naturales</h5>
+                    <p style="color: #ccc; font-size: 0.9rem;">Skincare artesanal 100% natural con avena, arroz y cebada para una piel más saludable.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Enlaces Rápidos</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#productos" style="color: #ccc; text-decoration: none;">Productos</a></li>
+                        <li><a href="#beneficios" style="color: #ccc; text-decoration: none;">Beneficios</a></li>
+                        <li><a href="#faq" style="color: #ccc; text-decoration: none;">Preguntas</a></li>
+                        <li><a href="#contacto" style="color: #ccc; text-decoration: none;">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Síguenos</h5>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank" style="color: #ccc; margin-right: 1rem;"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" style="color: #ccc; margin-right: 1rem;"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.tiktok.com" target="_blank" style="color: #ccc; margin-right: 1rem;"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://wa.me/51934820460" target="_blank" style="color: #ccc;"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Información</h5>
+                    <p style="color: #ccc; font-size: 0.9rem;">
+                        <strong>Ubicación:</strong> Huancayo, Junín<br>
+                        <strong>Teléfono:</strong> +51 934 820 460
+                    </p>
+                </div>
+            </div>
+            <hr style="border-color: #555;">
+            <div class="row">
+                <div class="col-md-6">
+                    <p style="color: #999; font-size: 0.9rem;">© 2026 Jabones Artesanales Naturales. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p style="color: #999; font-size: 0.9rem;">
+                        <a href="#" style="color: #ccc; text-decoration: none;">Política de Privacidad</a> | 
+                        <a href="#" style="color: #ccc; text-decoration: none;">Términos de Servicio</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CARRITO OFFCANVAS -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Mi Carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cart-items" class="mb-3"></div>
+            <div id="cart-empty" class="text-center py-5">
+                <i class="bi bi-bag" style="font-size: 3rem; color: #ccc;"></i>
+                <p class="mt-3" style="color: #999;">Tu carrito está vacío</p>
+            </div>
+            <hr>
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-2">
+                    <strong>Subtotal:</strong>
+                    <span id="cart-subtotal">S/ 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-3">
+                    <strong>Total:</strong>
+                    <span id="cart-total" style="font-size: 1.2rem; color: #A7C4A0;">S/ 0.00</span>
+                </div>
+            </div>
+            <button class="btn btn-lg w-100 mb-2" style="background-color: #A7C4A0; color: white;" onclick="proceedToCheckout()" id="checkout-btn" disabled>
+                <i class="bi bi-credit-card"></i> Proceder al Pago
+            </button>
+            <button class="btn btn-outline-secondary w-100" data-bs-dismiss="offcanvas">Continuar Comprando</button>
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Checkout - Completa tu Compra</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs mb-4" id="checkoutTabs">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#step1">1. Datos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#step2">2. Pago</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#step3">3. Confirmación</a>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+                        <!-- STEP 1: DATOS -->
+                        <div id="step1" class="tab-pane fade show active">
+                            <form id="checkoutForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Nombre Completo</label>
+                                    <input type="text" class="form-control" id="fullName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Celular</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="9XXXXXXXX" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Dirección</label>
+                                    <input type="text" class="form-control" id="address" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Ciudad / Provincia</label>
+                                    <select class="form-select" id="city" required>
+                                        <option value="">Selecciona tu ciudad</option>
+                                        <option value="Huancayo">Huancayo</option>
+                                        <option value="Concepción">Concepción</option>
+                                        <option value="Satipo">Satipo</option>
+                                        <option value="Tarma">Tarma</option>
+                                        <option value="La Merced">La Merced</option>
+                                        <option value="Chanchamayo">Chanchamayo</option>
+                                        <option value="Otra">Otra provincia</option>
+                                    </select>
+                                </div>
+                                <div id="minOrderWarning" class="alert alert-warning d-none" role="alert">
+                                    <i class="bi bi-exclamation-triangle"></i> Para clientes de otras provincias, el pedido mínimo es de 3 unidades.
+                                </div>
+                                <button type="button" class="btn btn-primary w-100" onclick="validateCheckoutStep1()">
+                                    Continuar al Pago
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- STEP 2: PAGO -->
+                        <div id="step2" class="tab-pane fade">
+                            <div class="text-center mb-4">
+                                <h5>Resumen de tu Compra</h5>
+                                <div id="payment-summary" class="mb-3"></div>
+                                <div class="alert alert-info">
+                                    <strong>Total a Pagar:</strong><br>
+                                    <span id="payment-total" style="font-size: 1.5rem; color: #A7C4A0;">S/ 0.00</span>
+                                </div>
+                            </div>
+
+                            <div class="payment-methods mb-4">
+                                <h6 class="mb-3">Métodos de Pago</h6>
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="yape" value="yape" checked>
+                                    <label class="form-check-label" for="yape">
+                                        <i class="bi bi-phone"></i> Yape
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="paymentMethod" id="plin" value="plin">
+                                    <label class="form-check-label" for="plin">
+                                        <i class="bi bi-phone"></i> Plin
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div id="qr-section" class="text-center mb-4">
+                                <p class="text-muted">Escanea el código QR o transfiere manualmente:</p>
+                                <div id="qr-code" class="mb-3"></div>
+                                <p class="text-muted">Número: <strong>+51 934 820 460</strong></p>
+                            </div>
+
+                            <button type="button" class="btn btn-success w-100" onclick="confirmPayment()">
+                                <i class="bi bi-check-circle"></i> Ya Realicé el Pago
+                            </button>
+                        </div>
+
+                        <!-- STEP 3: CONFIRMACIÓN -->
+                        <div id="step3" class="tab-pane fade">
+                            <div class="text-center mb-4">
+                                <div style="font-size: 3rem; color: #A7C4A0; margin-bottom: 1rem;">
+                                    <i class="bi bi-check-circle"></i>
+                                </div>
+                                <h4>¡Gracias por tu Compra!</h4>
+                                <p class="text-muted">Tu pedido ha sido registrado correctamente.</p>
+                            </div>
+
+                            <div class="order-summary bg-light p-3 rounded mb-4">
+                                <h6 class="mb-3">Resumen del Pedido</h6>
+                                <div id="order-items" class="mb-3"></div>
+                                <hr>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <strong>Total:</strong>
+                                    <span id="order-total">S/ 0.00</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <strong>Número de Pedido:</strong>
+                                    <span id="order-number">#000000</span>
+                                </div>
+                            </div>
+
+                            <div class="customer-info bg-light p-3 rounded mb-4">
+                                <h6 class="mb-3">Datos de Entrega</h6>
+                                <p class="mb-1"><strong>Nombre:</strong> <span id="confirm-name"></span></p>
+                                <p class="mb-1"><strong>Celular:</strong> <span id="confirm-phone"></span></p>
+                                <p class="mb-1"><strong>Dirección:</strong> <span id="confirm-address"></span></p>
+                                <p><strong>Ciudad:</strong> <span id="confirm-city"></span></p>
+                            </div>
+
+                            <button type="button" class="btn btn-success w-100 mb-2" onclick="sendWhatsApp()">
+                                <i class="bi bi-whatsapp"></i> Enviar Comprobante por WhatsApp
+                            </button>
+                            <button type="button" class="btn btn-outline-secondary w-100" onclick="resetCheckout()">
+                                Realizar Otra Compra
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- QRCode JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/checkout.js"></script>
+
+    <script>
+        // Inicializar AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
